@@ -35,9 +35,6 @@ Parameters:
 
 
 
-++
-
-Find NPlusMiner at: https://github.com/MrPlusGH/NPlusMiner/releases
 
 ++
 
