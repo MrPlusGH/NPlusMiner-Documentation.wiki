@@ -36,6 +36,6 @@ Parameters:
 
 
 
-++
 
+***
 Copyright (c) 2018 MrPlus (https://github.com/MrPlusGH/NPlusMiner)
