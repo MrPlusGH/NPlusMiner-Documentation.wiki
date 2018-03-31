@@ -1,7 +1,7 @@
 # NPlusMiner-Documentation
 
 * [Home][home]
-* [Overclocking][coverclocking]
+* [Overclocking][overclocking]
 * [BrainPlus Configuration Options][brainplus]
 
 [home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
