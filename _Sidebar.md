@@ -1,8 +1,9 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# NPlusMiner-Documentation
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+* [Home][home]
+* [Overclocking][coverclocking]
+* [BrainPlus Configuration Options][brainplus]
+
+[home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
+[brainplus]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/BrainPlus-Configuration-Options
+[overclocking]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Overclocking
