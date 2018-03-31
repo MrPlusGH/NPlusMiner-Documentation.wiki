@@ -9,12 +9,10 @@ This is the repository for NPlusMiner documentation, help, Wiki
 Find NPlusMiner at: https://github.com/MrPlusGH/NPlusMiner/releases
 
 **Prerequisites**
-
 PowerShell
-
 Visual C++ Redistributable 2013 and 2015/17 
 
-Overclocking
+**Overclocking**
   If overclocking, the overclocking settings need to be set before clicking start in NPM because of algorithm benchmarking.
   If overclocking settings were changed after the benchmarking, you'll need to run the ResetBenchmark.bat batch file.
   More overclocking information at: https://github.com/MrPlusGH/NPlusMiner-Documentation/blob/master/Overclocking.txt
