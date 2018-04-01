@@ -1,4 +1,4 @@
-# NPlusMiner-Documentation
+# NPlusMiner Documentation
 
 * [Home][home]
 * [Overclocking][overclocking]
