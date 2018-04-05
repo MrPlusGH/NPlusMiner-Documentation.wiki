@@ -8,7 +8,6 @@ This is the repository for NPlusMiner documentation, help, Wiki
 
 Find NPlusMiner at: https://github.com/MrPlusGH/NPlusMiner/releases
 
-* [Home][home]
 * [Config tab details][Config tab details]
 * [Overclocking][overclocking]
 * [BrainPlus Configuration Options][brainplus]
