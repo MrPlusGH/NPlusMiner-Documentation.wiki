@@ -9,8 +9,8 @@ This is the repository for NPlusMiner documentation, help, Wiki
 Find NPlusMiner at: https://github.com/MrPlusGH/NPlusMiner/releases
 
 * [Config Tab Details][Config Tab Details]
-* [Overclocking][Overclocking]
 * [Autostart][Autostart]
+* [Overclocking][Overclocking]
 * [BrainPlus Configuration Options][BrainPlus Configuration Options]
 
 [Config Tab Details]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Config-tab-details
