@@ -2,8 +2,8 @@
 
 * [Home][Home]
 * [Config Tab Details][Config Tab Details]
-* [Overclocking][Overclocking]
 * [Autostart][Autostart]
+* [Overclocking][Overclocking]
 * [BrainPlus Configuration Options][BrainPlus Configuration Options]
 
 [Home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
