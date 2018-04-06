@@ -1,11 +1,13 @@
 # NPlusMiner Documentation
 
-* [Home][home]
-* [Config tab details][Config tab details]
-* [Overclocking][overclocking]
-* [BrainPlus Configuration Options][brainplus]
+* [Home][Home]
+* [Config Tab Details][Config Tab Details]
+* [Overclocking][Overclocking]
+* [Autostart][Autostart]
+* [BrainPlus Configuration Options][BrainPlus Configuration Options]
 
-[home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
-[brainplus]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/BrainPlus-Configuration-Options
-[Config tab details]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Config-tab-details
-[overclocking]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Overclocking
+[Home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
+[Config Tab Details]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Config-tab-details
+[Overclocking]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Overclocking
+[Autostart]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Autostart
+[BrainPlus Configuration Options]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/BrainPlus-Configuration-Options
