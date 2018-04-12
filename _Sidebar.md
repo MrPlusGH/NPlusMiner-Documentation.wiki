@@ -4,6 +4,7 @@
 * [Config Tab Details][Config Tab Details]
 * [Autostart][Autostart]
 * [Overclocking][Overclocking]
+* [Estimations and Projections][Estimations and Projections]
 * [BrainPlus Configuration Options][BrainPlus Configuration Options]
 
 [Home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
@@ -11,3 +12,4 @@
 [Overclocking]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Overclocking
 [Autostart]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Autostart
 [BrainPlus Configuration Options]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/BrainPlus-Configuration-Options
+[Estimations and Projections]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Estimations-and-Projections
