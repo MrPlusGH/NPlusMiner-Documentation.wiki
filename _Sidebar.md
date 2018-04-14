@@ -8,7 +8,7 @@
 * [BrainPlus Configuration Options][BrainPlus Configuration Options]
 
 [Home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
-[Config Tab Details]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Config-tab-details
+[Config Tab Details]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Config-Tab-Details
 [Overclocking and Prerun]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Overclocking
 [Autostart]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Autostart
 [Estimations and Projections]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Estimations-and-Projections
