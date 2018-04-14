@@ -19,7 +19,7 @@ Find NPlusMiner at: https://github.com/MrPlusGH/NPlusMiner/releases
 
 [Home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
 [Config Tab Details]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Config-tab-details
-[Overclocking and Prerun]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Overclocking
+[Overclocking and Prerun]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Overclocking-and-Prerun
 [Autostart]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Autostart
 [Estimations and Projections]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Estimations-and-Projections
 [BrainPlus Configuration Options]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/BrainPlus-Configuration-Options
