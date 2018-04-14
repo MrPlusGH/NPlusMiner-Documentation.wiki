@@ -21,3 +21,17 @@ Find NPlusMiner at: https://github.com/MrPlusGH/NPlusMiner/releases
 [Autostart]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Autostart
 [BrainPlus Configuration Options]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/BrainPlus-Configuration-Options
 [Estimations and Projections]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Estimations-and-Projections
+
+*****
+
+Easy configuration, easy start in two steps:
+
+      Run NPLusMiner
+    
+      1. Enter your BTC address and the worker name of your choice
+      2. Hit "Start"
+Fee:
+
+      The default fee is set at 8 minutes per day (0.5%) that can be changed in the config tab.  When set to less than 3 minutes, the fee is set to lottery.  The lottery is 0 or any value between 3 and 8.
+
+*****
