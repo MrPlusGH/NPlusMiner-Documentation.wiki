@@ -1,4 +1,4 @@
-Welcome to the NPlusMiner Documentation wiki!
+Welcome to the NPlusMiner Documentation Wiki!
 
 Copyright © 2018 MrPlus (https://github.com/MrPlusGH/NPlusMiner)
 
