@@ -10,7 +10,6 @@ This is the repository for NPlusMiner documentation, help, Wiki
 
 Find NPlusMiner at: https://github.com/MrPlusGH/NPlusMiner/releases
 
-* [Home][Home]
 * [Config Tab Details][Config Tab Details]
 * [Features][Features]
 * [Autostart][Autostart]
