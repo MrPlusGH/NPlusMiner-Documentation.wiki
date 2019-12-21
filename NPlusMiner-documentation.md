@@ -2,7 +2,7 @@ Welcome to the NPlusMiner Documentation Wiki!
 
 Copyright © 2018 MrPlus (https://github.com/MrPlusGH/NPlusMiner)
 
-![alt text](https://github.com/MrPlusGH/NPlusMiner/blob/2.1/NPM.png)
+![alt text](https://github.com/MrPlusGH/NPlusMiner/raw/master/Includes/NPM.png)
 # NPlusMiner Documentation
 
 **Want to participate on this Wiki?** Post an issue with your proposal or make a pull request with your updates.
