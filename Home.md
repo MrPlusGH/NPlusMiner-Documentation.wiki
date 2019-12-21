@@ -47,4 +47,4 @@ Fee:
       from 3 to 8.
 
 ***
-Copyright © 2019 Designer91
+Copyright © 2018 MrPlus (https://github.com/MrPlusGH/NPlusMiner)
