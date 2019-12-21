@@ -1,4 +1,7 @@
 ![alt text](https://github.com/MrPlusGH/NPlusMiner/raw/master/Includes/NPM.png)
+
+This page is outdated
+
 # BrainPlus Configuration Options
 BrainPlus does not need any configuration tuning. Default settings have proven to be effective.
 
