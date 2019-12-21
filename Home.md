@@ -6,6 +6,9 @@ Copyright © 2018 MrPlus (https://github.com/MrPlusGH/NPlusMiner)
 <img src="https://github.com/MrPlusGH/NPlusMiner/raw/master/Includes/NPM.gif" width="128" height="128">
 </p>
 
+Many thanks For their contirubution here:
+@Designer91, @Tesla74
+
 # NPlusMiner Documentation
 
 **Want to participate on this Wiki?** Post an issue with your proposal or make a pull request with your updates.
