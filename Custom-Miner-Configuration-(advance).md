@@ -1,4 +1,4 @@
-![alt text](https://github.com/MrPlusGH/NPlusMiner/blob/2.1/NPM.png)
+![alt text](https://github.com/MrPlusGH/NPlusMiner/raw/master/Includes/NPM.png)
 # Using Miner Custom Configuration(advance)
 *This is located at the bottom of the Configuration tab*
  all changes to configuration are referred to as rules 
