@@ -1,5 +1,5 @@
 ![alt text](https://github.com/MrPlusGH/NPlusMiner/raw/master/Includes/NPM.png)
-# Using Miner Custom Configuration(advanced)
+# Using Miner Custom Configuration (advanced)
 *This is located at the bottom of the Configuration tab*
  all changes to configuration are referred to as rules 
  Rules can be enabled/disabled individually after being added to the NPlus software 
