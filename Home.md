@@ -45,6 +45,5 @@ Fee:
       the fee is set to lottery.  The lottery is 0 or any value
       from 3 to 8.
 
-*****
 ***
 Copyright © 2019 Designer91
