@@ -10,7 +10,7 @@
 * [Manual Configuration][Manual Configuration]
 * [Miner Advance Configuration][Miner Advance Configuration]
 
-[Home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
+[Home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/NPlusMiner-documentation
 [Config Tab Details]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Config-Tab-Details
 [Features]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Features
 [Overclocking and Prerun]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Overclocking-and-Prerun
