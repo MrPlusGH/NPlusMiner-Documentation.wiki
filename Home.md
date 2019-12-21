@@ -41,10 +41,7 @@ Easy configuration, easy start in two steps:
       2. Hit "Start"
 Fee:
 
-      The default fee is set at 8 minutes per day (0.5%) that can be
-      changed in the config tab.  When set to less than 3 minutes,
-      the fee is set to lottery.  The lottery is 0 or any value
-      from 3 to 8.
+      The developers fee is 8 minutes per day (0.5%).
 
 ***
 Copyright © 2018 MrPlus (https://github.com/MrPlusGH/NPlusMiner)
