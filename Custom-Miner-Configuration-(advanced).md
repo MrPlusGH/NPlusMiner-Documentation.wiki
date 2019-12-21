@@ -26,7 +26,7 @@ Only one rule can apply at a time.
 - ***Custom Command Additions*** is where  you insert the miners supported code strings for additional commands such as gpu min and max temperature, threads to use ETC **[Note:  please see individual miner program github or dev page to find supported commands]**
 
 
-**These can be used in any combination with the only Mandatory field being Algorithm.  Leaving a box blank reverts that section to the softwares predefined default. By using multiple boxes we can define things such as** : ``` pool x can mine coin y  using x threads  at z difficulty.```
+These can be used in any combination with the only Mandatory field being Algorithm.  Leaving a box blank reverts that section to the softwares predefined default. By using multiple boxes we can define things such as : ``` pool x can mine coin y  using x threads  at z difficulty.```
  
  
 ***
