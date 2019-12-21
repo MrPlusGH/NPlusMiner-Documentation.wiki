@@ -7,7 +7,7 @@
  - ***Pool*** is where you can select what pool the new rule applies to. This box can be left empty for globally applying to all selected pools.
  - ***Miner*** Defines the specific miner you want to use custom command additions on such as  defining  threads to use or other strings the miner supports **[Note:  please see individual miner program github or dev page to find supported commands]**
 - ***Coin***,***Include Coins***,***Exclude Coins***  Coin can be used to include or exclude a coin from being mined on pools that support coin selection.
- - ***Custom Password additions*** is where you can apply specific code to a pool using their supported additional string `(d=X,sd=X, also currency selection c=X)`
+ - ***Custom Password Additions*** is where you can apply specific code to a pool using their supported additional string `(d=X,sd=X, also currency selection c=X)`
 - ***Custom Command Additions*** is where  you insert the miners supported code strings for additional commands such as gpu min and max temperature, threads to use ETC **[Note:  please see individual miner program github or dev page to find supported commands]**
 
 
