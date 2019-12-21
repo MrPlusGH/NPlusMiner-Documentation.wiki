@@ -20,6 +20,7 @@ Find NPlusMiner at: https://github.com/MrPlusGH/NPlusMiner/releases
 * [BrainPlus Configuration Options][BrainPlus Configuration Options]
 * [Manual Configuration][Manual Configuration]
 *[Miner Advance Configuration][Miner Advance Configuration]
+
 [Home]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki
 [Config Tab Details]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Config-Tab-Details
 [Features]: https://github.com/MrPlusGH/NPlusMiner-Documentation/wiki/Features
