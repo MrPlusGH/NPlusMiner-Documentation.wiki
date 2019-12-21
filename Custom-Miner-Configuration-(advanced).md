@@ -21,6 +21,7 @@ Only one rule can apply at a time.
         6 - "Algorithm, , , Coin"
         7 - "Algorithm, Pool, Miner, Coin"
 
+## Rules Action
  - ***Custom Password Additions*** is where you can apply specific code to a pool using their supported additional string `(d=X,sd=X, also currency selection c=X)`
 - ***Custom Command Additions*** is where  you insert the miners supported code strings for additional commands such as gpu min and max temperature, threads to use ETC **[Note:  please see individual miner program github or dev page to find supported commands]**
 
