@@ -11,7 +11,7 @@ Many thanks for their contribution here:
 
 # NPlusMiner Documentation
 
-**Want to participate on this Wiki?** Post an issue with your proposal or make a pull request with your updates.
+**Want to participate on this Wiki?** Post an issue with your proposal.
 
 Find NPlusMiner at: https://github.com/MrPlusGH/NPlusMiner/releases
 
