@@ -3,6 +3,7 @@ Welcome to the NPlusMiner Documentation Wiki!
 Copyright © 2018-2020 MrPlus (https://github.com/MrPlusGH/NPlusMiner)
 
 <p align="center">
+<a href="https://github.com/MrPlusGH/NPlusMiner/raw/7.4.2/Utils/WebUI.png"> <img src="https://github.com/MrPlusGH/NPlusMiner/raw/7.4.2/Utils/WebUI.png" width="128" height="128"></a>
 <img src="https://github.com/MrPlusGH/NPlusMiner/raw/master/Includes/NPM.gif" width="128" height="128">
 </p>
 
