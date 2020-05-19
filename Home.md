@@ -44,7 +44,7 @@ Easy configuration, easy start in two steps:
       2. Hit "Start"
 Fee:
 
-      The developers fee is 8 minutes per day (0.5%).
+      The developers fee is 16 minutes per day (1%).
 
 ***
 Copyright © 2018 MrPlus (https://github.com/MrPlusGH/NPlusMiner)
